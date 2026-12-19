@@ -1,0 +1,8 @@
+{
+  "appId": "com.mamalife.app",
+  "appName": "MamaLife",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
